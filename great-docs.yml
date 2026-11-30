@@ -9,6 +9,19 @@ repo: https://github.com/mjfrigaard/hubbub
 site_url: https://mjfrigaard.github.io/hubbub/
 pypi: false
 
+# Docs Theme
+# ----------
+# The Veldt palette (The Saturday Evening Post, September 23, 1950); fonts
+# and the rest are in docs-theme.css
+accent_color:
+  light: "#BC4E22"   # Lion Rust
+  dark: "#E68926"    # Savanna Gold
+navbar_color:
+  light: "#EEF2F0"   # Wall White
+  dark: "#1E1E1B"    # Shade, deepened
+site:
+  css: docs-theme.css
+
 authors:
   - name: Martin Frigaard
     role: Author
