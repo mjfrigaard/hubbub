@@ -31,12 +31,17 @@ docs = [
     "great-docs; python_version >= '3.11'",
     "jupyter",
     "pyarrow",
+    "radon",
+    "callgrove @ git+https://github.com/mjfrigaard/callgrove",
     "plotly>=5.0",
     "pandas",
 ]
 
 [tool.uv]
 default-groups = ["dev", "docs"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/hubbub"]
