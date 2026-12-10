@@ -19,8 +19,10 @@ accent_color:
 navbar_color:
   light: "#EEF2F0"   # Wall White
   dark: "#1E1E1B"    # Shade, deepened
-site:
-  css: docs-theme.css
+quarto:
+  format:
+    html:
+      css: docs-theme.css
 
 authors:
   - name: Martin Frigaard
